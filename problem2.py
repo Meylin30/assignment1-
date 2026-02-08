@@ -71,11 +71,6 @@ def main():
         print("Nodes expanded:", expanded)
         print()
 
-    print("Comparison (limit 4 vs 8):")
-    print("- If the limit is too small, DLS can fail even when a solution exists.")
-    print("- A bigger limit increases the chance of success, but may expand more nodes.")
-    print("- DLS is basically DFS with a depth cap, so it’s not guaranteed to find the shortest path.")
-
 
 if __name__ == "__main__":
     main()
